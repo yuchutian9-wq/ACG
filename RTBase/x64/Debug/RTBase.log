@@ -1,0 +1,11 @@
+﻿  Main.cpp
+D:\Master Degree\ACG\RTBase-main\RTBase\Imaging.h(174,23): warning C4018: “<”: 有符号/无符号不匹配
+  (编译源文件“Main.cpp”)
+  
+D:\Master Degree\ACG\RTBase-main\RTBase\Imaging.h(174,48): warning C4018: “<”: 有符号/无符号不匹配
+  (编译源文件“Main.cpp”)
+  
+D:\Master Degree\ACG\RTBase-main\RTBase\Imaging.h(182,21): warning C4018: “<”: 有符号/无符号不匹配
+  (编译源文件“Main.cpp”)
+  
+  RTBase.vcxproj -> D:\Master Degree\ACG\RTBase-main\x64\Debug\RTBase.exe
